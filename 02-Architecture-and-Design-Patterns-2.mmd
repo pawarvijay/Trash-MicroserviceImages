@@ -1,0 +1,6 @@
+graph LR
+    Client[User: Web, Mobile] --> Combined[Unified Gateway+Auth Service+BFF]
+    Combined --> UserService[User Service]
+    Combined --> OrderService[Order Service]
+    Combined --> ProductService[Product Service]
+    Combined --> AnalyticsService[Analytics Service]
