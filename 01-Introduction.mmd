@@ -1,0 +1,12 @@
+graph TD
+    subgraph Monolith
+        A[UI] --> B[Business Logic]
+        B --> C[(Database)]
+    end
+    subgraph Microservices
+        D[UI] --> E[API Gateway]
+        E --> F[Service A]
+        E --> G[Service B]
+        F --> H[(DB A)]
+        G --> I[(DB B)]
+    end
