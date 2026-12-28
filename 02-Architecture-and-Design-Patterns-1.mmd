@@ -1,0 +1,9 @@
+graph LR
+    Client[User: Web, Mobile] -->|REST| Gateway[API Gateway: Kong]
+    Gateway -->|Auth Request| Auth[Auth Service]
+    Auth -->|Success| BFF[BFF Layer: Node.js]
+    Auth -->|Failure | Client
+    BFF -->|API Calls| UserService[User Service]
+    BFF -->|API Calls| OrderService[Order Service]
+    BFF -->|API Calls| ProductService[Product Service]
+    BFF -->|API Calls| AnalyticsService[Analytics Service]
